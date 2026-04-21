@@ -1,0 +1,6 @@
+@EnglishQuizAPI_HostAddress = http://localhost:5241
+
+GET {{EnglishQuizAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
